@@ -1,0 +1,6 @@
+Word Frequency Analysis
+==============================
+hello: 3
+python: 2
+world: 1
+java: 1
